@@ -1,0 +1,12 @@
+
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "TaskFlow API backend project",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  }
+}
