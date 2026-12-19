@@ -116,3 +116,40 @@ are not included in Week 01.
 
 Wubet Tamrat
 
+## API Endpoints
+
+The TaskFlow API currently provides the following endpoints:
+
+| Method | Endpoint | Description | Success Status |
+|---|---|---|---|
+| GET | `/` | Returns a welcome message and server status | 200 |
+| GET | `/health` | Checks whether the server is running | 200 |
+| GET | Any other path | Returns a route-not-found message | 404 |
+
+### Example Responses
+
+**GET /**
+
+```json
+{
+  "message": "Welcome to TaskFlow API",
+  "status": "running"
+}
+```
+
+**GET /health**
+
+```json
+{
+  "status": "ok"
+}
+```
+
+**GET /unknown**
+
+```json
+{
+  "message": "Route not found",
+  "status": 404
+}
+```
