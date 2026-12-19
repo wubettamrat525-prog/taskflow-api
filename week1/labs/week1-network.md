@@ -101,3 +101,77 @@ objects using response.json().
 
 The returned todo information was printed
 in the terminal.
+## 11. Practical HTTP Request and Response Examples
+
+### Example 1: Welcome Route
+
+Request:
+
+```http
+GET / HTTP/1.1
+Host: localhost:3000
+```
+
+Response status:
+
+```text
+200 OK
+```
+
+Response body:
+
+```json
+{
+  "message": "Welcome to TaskFlow API",
+  "status": "running"
+}
+```
+
+### Example 2: Health Check
+
+Request:
+
+```http
+GET /health HTTP/1.1
+Host: localhost:3000
+```
+
+Response status:
+
+```text
+200 OK
+```
+
+Response body:
+
+```json
+{
+  "status": "ok"
+}
+```
+
+### Example 3: Unknown Route
+
+Request:
+
+```http
+GET /unknown HTTP/1.1
+Host: localhost:3000
+```
+
+Response status:
+
+```text
+404 Not Found
+```
+
+Response body:
+
+```json
+{
+  "message": "Route not found",
+  "status": 404
+}
+```
+
+These examples demonstrate how the TaskFlow API responds to different HTTP requests.
