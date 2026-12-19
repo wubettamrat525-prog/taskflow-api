@@ -1,4 +1,9 @@
 
+// Week 01 Lab: Fetch Todos from JSONPlaceholder
+// This script demonstrates how to make an HTTP GET request
+// using JavaScript's built-in fetch() function.
+
+// Public API endpoint containing todo items
 const API_URL = 'https://jsonplaceholder.typicode.com/todos';
 
 async function fetchTodos() {
